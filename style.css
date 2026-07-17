@@ -187,7 +187,8 @@ body {
 
 .hero-image {
     height: 80vh;
-    border-radius: 100%;
+    width: 85vh;
+    border-radius: 50%;
 }
 
 .hero-bg {
